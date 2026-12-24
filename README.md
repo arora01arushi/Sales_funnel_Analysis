@@ -61,15 +61,16 @@ SELECT * FROM read_csv_auto('user_events.csv');
 ```
 Sales-Funnel-Analysis/
 │
-├── Data/
+├── data/
 │   └── user_events.csv
 │
 ├── sql/
-│   └── sales_funnel_analysis.sql
+│   ├── sales_funnel_analysis.sql
+│   └── Analysis.md
 │
-├── Analysis.md
-│
-├── Insights.md
+├── Business_Insights_and_Recommendations/
+│   ├── Insights.md
+│   └── Recommendations.md
 │
 └── README.md
 ```
