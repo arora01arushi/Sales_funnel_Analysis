@@ -41,7 +41,6 @@ SQL (DuckDB), using CTEs, conditional aggregation and date functions.
 
 Recommendations are in [INSIGHTS.md](INSIGHTS.md).
 
-Analysis results are in [Analysis.md]
 
 ## How to run
 
@@ -66,8 +65,7 @@ Sales-Funnel-Analysis/
 │
 ├── sql/
 │   ├── sales_funnel_analysis.sql
-│   └── Analysis.md
-│
+│  │
 ├── Business_Insights_and_Recommendations/
 │   ├── Insights.md
 │   └── Recommendations.md
