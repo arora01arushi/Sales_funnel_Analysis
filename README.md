@@ -58,15 +58,15 @@ SELECT * FROM read_csv_auto('user_events.csv');
 ## Project structure
 
 ```
-Sales-Funnel-Analysis/
+Sales-Funnel-Analysis
 │
-├── data/
+├── Data/
 │   └── user_events.csv
 │
 ├── sql/
 │   ├── sales_funnel_analysis.sql
-│  │
-├── Business_Insights_and_Recommendations/
+│ 
+├── Business_Insights_and_Recommendations
 │   ├── Insights.md
 │   └── Recommendations.md
 │
